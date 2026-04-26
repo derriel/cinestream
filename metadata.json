@@ -1,0 +1,6 @@
+{
+  "name": "CineStream",
+  "description": "A Netflix-inspired movie streaming platform with an admin dashboard for content management, search, and AI-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
